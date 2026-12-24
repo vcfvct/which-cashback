@@ -143,6 +143,30 @@
       ]
     },
     {
+      "card_id": "discover_it",
+      "year": 2026,
+      "quarter": 4,
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "categories": [
+        "Restaurants",
+        "Entertainment",
+        "Utilities"
+      ]
+    },
+    {
+      "card_id": "discover_it",
+      "year": 2027,
+      "quarter": 1,
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-31",
+      "categories": [
+        "Grocery Stores",
+        "Home Improvement Stores",
+        "Department Stores"
+      ]
+    },
+    {
       "card_id": "chase_freedom",
       "year": 2026,
       "quarter": 1,
@@ -176,6 +200,29 @@
         "Gas Stations",
         "Public Transit",
         "EV Charging"
+      ]
+    },
+    {
+      "card_id": "chase_freedom",
+      "year": 2026,
+      "quarter": 4,
+      "start_date": "2026-10-01",
+      "end_date": "2026-12-31",
+      "categories": [
+        "Grocery Stores",
+        "Dining",
+        "American Red Cross Donations"
+      ]
+    },
+    {
+      "card_id": "chase_freedom",
+      "year": 2027,
+      "quarter": 1,
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-31",
+      "categories": [
+        "Grocery Stores",
+        "Top Streaming Services"
       ]
     }
   ]
